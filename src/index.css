@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Palette from Stitch Design Tokens */
+  --color-primary: #6b0f2e;
+  --color-primary-container: #8a3ffc;
+  --color-accent-purple: #8a3ffc;
+  --color-accent-purple-hover: #7015e2;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #f5f0ff;
+
+  --color-secondary: #3ec5f3;
+  --color-secondary-fixed: #bce9ff;
+  --color-secondary-fixed-dim: #3ec5f3;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #00566e;
+
+  --color-surface: #ffffff;
+  --color-surface-bright: #ffffff;
+  --color-surface-dim: #dad7f0;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #e9e6ff;
+  --color-surface-container-soft: #f5f3ff;
+  --color-surface-container: #e9e6ff;
+  --color-surface-container-high: #e2deff;
+  --color-surface-container-highest: #dcd8ff;
+
+  --color-on-surface: #1a1a2b;
+  --color-on-surface-variant: #4b4455;
+  --color-outline: #7c7487;
+  --color-outline-variant: #cdc2d8;
+  --color-error: #ba1a1a;
+
+  /* Typography */
+  --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Poppins", ui-sans-serif, system-ui, sans-serif;
+
+  /* Spacing rhythm */
+  --spacing-gutter: 1.5rem;
+  --spacing-margin: 3rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--color-on-surface);
+    background-color: var(--color-surface);
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overscroll-behavior: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .pt-safe {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+}
+
+.fira-card-shadow {
+  box-shadow: 0 4px 20px -2px rgba(107, 15, 46, 0.06);
+}
+
+.fira-cta-shadow {
+  box-shadow: 0 4px 20px -2px rgba(138, 63, 252, 0.28);
+}
+
+@keyframes firaFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fira-in {
+  animation: firaFadeIn 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fira-in {
+    animation: none;
+  }
+}

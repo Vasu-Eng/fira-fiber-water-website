@@ -1,0 +1,6 @@
+{
+  "name": "FIRA — India's First Soluble Fibre Water",
+  "description": "7.5g of soluble dietary fibre in every 500ml bottle. Zero sugar, zero aftertaste, tastes just like pure water. Pre-launch waitlist, ingredients, brand story, and B2B partnerships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
